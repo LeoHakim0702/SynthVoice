@@ -1,0 +1,5 @@
+{
+  "name": "SynthVoice Web",
+  "description": "iOS 7 styled AI Voice Changer and Melody Engine using Web Audio API.",
+  "requestFramePermissions": ["microphone"]
+}
